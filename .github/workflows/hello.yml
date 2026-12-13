@@ -17,3 +17,4 @@ jobs:
           echo "Triggered by: $GITHUB_EVENT_NAME"
           echo "Commit      : $GITHUB_SHA"
           echo "Runner OS   : $RUNNER_OS"
+
